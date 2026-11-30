@@ -132,7 +132,7 @@ The GitHub Actions pipeline builds and runs the game on **6 configurations**:
 | Ubuntu 24.04 | Clang 18 | n/a |
 | Ubuntu 22.04 | GCC 12 | AddressSanitizer |
 | Ubuntu 22.04 | GCC 12 | Valgrind |
-| macOS 14 | Apple Clang 15 | n/a |
+| macOS 15 | Apple Clang | n/a |
 | Windows 2022 | MSVC 19.44 | AddressSanitizer |
 | Windows 2022 | MinGW GCC 13 | n/a |
 
