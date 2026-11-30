@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 # The Branded Warrior
 
 **A turn-based roguelike dungeon crawler written in modern C++ and SFML 3.**
