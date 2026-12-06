@@ -20,7 +20,7 @@ Every floor is generated fresh. Every enemy thinks differently. Clear the floor,
 </div>
 
 ---
-
+ 
 ## Highlights
 
 - **Procedural dungeons.** Each floor is a new 50×37 map: random rooms, carved corridors, auto-placed doors and obstacles, and an exit pushed far from where you spawn.
