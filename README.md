@@ -13,7 +13,7 @@ Every floor is generated fresh. Every enemy thinks differently. Clear the floor,
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPLv3-blue)](LICENSE)
 
 <!-- Record ~10 s of gameplay and save it as docs/gameplay.gif -->
-<img src="docs/gameplay.gif" alt="Gameplay: the hero fights a goblin and descends to the next floor" width="720">
+<img src="docs/gif_branded_warrior.gif" alt="Gameplay: the hero fights a goblin and descends to the next floor" width="720">
 
 [**Download a build**](https://github.com/OmarSorin/The_Branded_Warrior/releases) · [Build from source](#build-from-source) · [How it works](#how-it-works)
 
