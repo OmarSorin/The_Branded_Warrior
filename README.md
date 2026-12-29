@@ -2,7 +2,7 @@
  
 # The Branded Warrior
 
-**A turn-based roguelike dungeon crawler written in modern C++ and SFML 3.**
+**A turn-based roguelike dungeon crawler written in modern C++ and SFML 3.** 
 
 Every floor is generated fresh. Every enemy thinks differently. Clear the floor, find the exit, go deeper.
 
